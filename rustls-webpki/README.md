@@ -1,6 +1,6 @@
 # rustls-webpki
 
-In TheVault 1.0.3-cf3538c.
+In TheVault 1.0.4-f091063.
 
 - **rustls-webpki** 0.103.16, licence ISC (Rust crate (in TheVault's programs))
   - source: https://crates.io/crates/rustls-webpki/0.103.16

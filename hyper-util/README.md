@@ -1,6 +1,6 @@
 # hyper-util
 
-In TheVault 1.0.3-cf3538c.
+In TheVault 1.0.4-f091063.
 
 - **hyper-util** 0.1.21, licence MIT (Rust crate (in TheVault's programs))
   - source: https://crates.io/crates/hyper-util/0.1.21

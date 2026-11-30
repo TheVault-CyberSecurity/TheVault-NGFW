@@ -1,6 +1,6 @@
 # serde_json
 
-In TheVault 1.0.3-cf3538c.
+In TheVault 1.0.4-f091063.
 
 - **serde_json** 1.0.151, licence MIT OR Apache-2.0 (Rust crate (in TheVault's programs))
   - source: https://crates.io/crates/serde_json/1.0.151
