@@ -1,7 +1,7 @@
 # shared-mime-info
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **shared-mime-info** 2.4-5+b2, licence GPL-2 (Debian)
-  - Debian source package `shared-mime-info` 2.4-5: [shared-mime-info_2.4-5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/shared-mime-info_2.4-5.tar)
+  - Debian source package `shared-mime-info` 2.4-5: [shared-mime-info_2.4-5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/shared-mime-info_2.4-5.tar)
   - also at https://snapshot.debian.org/package/shared-mime-info/2.4-5/

@@ -1,7 +1,7 @@
 # vector
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **vector** 0.58.0-1, licence MPL-2.0 (apt.vector.dev)
   - upstream: https://github.com/vectordotdev/vector (tag 0.58.0)
-  - source: [vector_0.58.0-1.tar.gz](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/vector_0.58.0-1.tar.gz)
+  - source: [vector_0.58.0-1.tar.gz](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/vector_0.58.0-1.tar.gz)

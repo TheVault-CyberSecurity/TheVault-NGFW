@@ -1,7 +1,7 @@
 # os-prober
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **os-prober** 1.83, licence GPL (Debian)
-  - Debian source package `os-prober` 1.83: [os-prober_1.83.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/os-prober_1.83.tar)
+  - Debian source package `os-prober` 1.83: [os-prober_1.83.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/os-prober_1.83.tar)
   - also at https://snapshot.debian.org/package/os-prober/1.83/

@@ -1,7 +1,7 @@
 # libexpat1
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **libexpat1** 2.9.0-1~deb13u1, licence MIT (Debian)
-  - Debian source package `expat` 2.9.0-1~deb13u1: [expat_2.9.0-1.deb13u1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/expat_2.9.0-1.deb13u1.tar)
+  - Debian source package `expat` 2.9.0-1~deb13u1: [expat_2.9.0-1.deb13u1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/expat_2.9.0-1.deb13u1.tar)
   - also at https://snapshot.debian.org/package/expat/2.9.0-1~deb13u1/

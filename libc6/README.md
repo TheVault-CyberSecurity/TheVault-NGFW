@@ -1,7 +1,7 @@
 # libc6
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **libc6** 2.41-12+deb13u5, licence LGPL-2.1+ (Debian)
-  - Debian source package `glibc` 2.41-12+deb13u5: [glibc_2.41-12.deb13u5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/glibc_2.41-12.deb13u5.tar)
+  - Debian source package `glibc` 2.41-12+deb13u5: [glibc_2.41-12.deb13u5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/glibc_2.41-12.deb13u5.tar)
   - also at https://snapshot.debian.org/package/glibc/2.41-12%2Bdeb13u5/

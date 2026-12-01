@@ -1,7 +1,7 @@
 # libbrotli1
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **libbrotli1** 1.1.0-2+deb13u1, licence MIT (Debian)
-  - Debian source package `brotli` 1.1.0-2+deb13u1: [brotli_1.1.0-2.deb13u1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/brotli_1.1.0-2.deb13u1.tar)
+  - Debian source package `brotli` 1.1.0-2+deb13u1: [brotli_1.1.0-2.deb13u1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/brotli_1.1.0-2.deb13u1.tar)
   - also at https://snapshot.debian.org/package/brotli/1.1.0-2%2Bdeb13u1/

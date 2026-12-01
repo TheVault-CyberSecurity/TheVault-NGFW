@@ -1,7 +1,7 @@
 # liblcms2-2
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **liblcms2-2** 2.16-2+deb13u2, licence MIT (Debian)
-  - Debian source package `lcms2` 2.16-2+deb13u2: [lcms2_2.16-2.deb13u2.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/lcms2_2.16-2.deb13u2.tar)
+  - Debian source package `lcms2` 2.16-2+deb13u2: [lcms2_2.16-2.deb13u2.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/lcms2_2.16-2.deb13u2.tar)
   - also at https://snapshot.debian.org/package/lcms2/2.16-2%2Bdeb13u2/

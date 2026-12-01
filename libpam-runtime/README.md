@@ -1,7 +1,7 @@
 # libpam-runtime
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **libpam-runtime** 1.7.0-5, licence BSD-3-clause or GPL (Debian)
-  - Debian source package `pam` 1.7.0-5: [pam_1.7.0-5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/pam_1.7.0-5.tar)
+  - Debian source package `pam` 1.7.0-5: [pam_1.7.0-5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/pam_1.7.0-5.tar)
   - also at https://snapshot.debian.org/package/pam/1.7.0-5/

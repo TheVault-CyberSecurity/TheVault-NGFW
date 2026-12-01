@@ -1,7 +1,7 @@
 # libwayland-egl1
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **libwayland-egl1** 1.23.1-3, licence X11 (Debian)
-  - Debian source package `wayland` 1.23.1-3: [wayland_1.23.1-3.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/wayland_1.23.1-3.tar)
+  - Debian source package `wayland` 1.23.1-3: [wayland_1.23.1-3.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/wayland_1.23.1-3.tar)
   - also at https://snapshot.debian.org/package/wayland/1.23.1-3/

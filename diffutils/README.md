@@ -1,7 +1,7 @@
 # diffutils
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **diffutils** 1:3.10-4, licence GPL-3+ (Debian)
-  - Debian source package `diffutils` 1:3.10-4: [diffutils_1.3.10-4.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/diffutils_1.3.10-4.tar)
+  - Debian source package `diffutils` 1:3.10-4: [diffutils_1.3.10-4.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/diffutils_1.3.10-4.tar)
   - also at https://snapshot.debian.org/package/diffutils/1%3A3.10-4/

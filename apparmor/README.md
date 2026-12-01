@@ -1,7 +1,7 @@
 # apparmor
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **apparmor** 4.1.0-1, licence GPL-2+ (Debian)
-  - Debian source package `apparmor` 4.1.0-1: [apparmor_4.1.0-1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/apparmor_4.1.0-1.tar)
+  - Debian source package `apparmor` 4.1.0-1: [apparmor_4.1.0-1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/apparmor_4.1.0-1.tar)
   - also at https://snapshot.debian.org/package/apparmor/4.1.0-1/

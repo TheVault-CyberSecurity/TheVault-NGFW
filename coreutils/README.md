@@ -1,7 +1,7 @@
 # coreutils
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **coreutils** 9.7-3, licence GPL-3+ (Debian)
-  - Debian source package `coreutils` 9.7-3: [coreutils_9.7-3.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/coreutils_9.7-3.tar)
+  - Debian source package `coreutils` 9.7-3: [coreutils_9.7-3.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/coreutils_9.7-3.tar)
   - also at https://snapshot.debian.org/package/coreutils/9.7-3/

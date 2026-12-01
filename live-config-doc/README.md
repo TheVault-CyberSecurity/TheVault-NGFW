@@ -1,7 +1,7 @@
 # live-config-doc
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **live-config-doc** 11.0.5, licence GPL-3+ (Debian)
-  - Debian source package `live-config` 11.0.5: [live-config_11.0.5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/live-config_11.0.5.tar)
+  - Debian source package `live-config` 11.0.5: [live-config_11.0.5.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/live-config_11.0.5.tar)
   - also at https://snapshot.debian.org/package/live-config/11.0.5/

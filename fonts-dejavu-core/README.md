@@ -1,7 +1,7 @@
 # fonts-dejavu-core
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **fonts-dejavu-core** 2.37-8, licence bitstream-vera (Debian)
-  - Debian source package `fonts-dejavu` 2.37-8: [fonts-dejavu_2.37-8.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/fonts-dejavu_2.37-8.tar)
+  - Debian source package `fonts-dejavu` 2.37-8: [fonts-dejavu_2.37-8.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/fonts-dejavu_2.37-8.tar)
   - also at https://snapshot.debian.org/package/fonts-dejavu/2.37-8/

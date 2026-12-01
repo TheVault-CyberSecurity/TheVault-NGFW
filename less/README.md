@@ -1,7 +1,7 @@
 # less
 
-In TheVault 1.0.4-f091063.
+In TheVault 1.0.5-151dea7.
 
 - **less** 668-1, licence GPL-3+ or Less (Debian)
-  - Debian source package `less` 668-1: [less_668-1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.4-f091063/less_668-1.tar)
+  - Debian source package `less` 668-1: [less_668-1.tar](https://github.com/TheVault-CyberSecurity/TheVault-NGFW/releases/download/1.0.5-151dea7/less_668-1.tar)
   - also at https://snapshot.debian.org/package/less/668-1/
